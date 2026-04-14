@@ -1,0 +1,34 @@
+{
+  "name": "hng-stage0-genderize-api",
+  "version": "1.0.0",
+  "description": "Stage 0 backend task for HNG: a gender classification API using Genderize",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iibrahimx/hng-stage0-genderize-api.git"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "api",
+    "genderize",
+    "hng"
+  ],
+  "author": "Ibrahim",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/iibrahimx/hng-stage0-genderize-api/issues"
+  },
+  "homepage": "https://github.com/iibrahimx/hng-stage0-genderize-api#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
