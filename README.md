@@ -6,11 +6,7 @@ A simple Express API built for the HNG Stage 0 Backend task. The API exposes a `
 
 ## Live API
 
-Add your deployed base URL here after deployment.
-
-Example:
-
-`https://your-service-name.onrender.com`
+[Deployed API](https://hng-stage0-genderize-api.onrender.com/)
 
 ---
 

@@ -2,14 +2,24 @@ async function fetchGenderPrediction(name) {
   const encodedName = encodeURIComponent(name);
   const url = `https://api.genderize.io/?name=${encodedName}`;
 
-  const response = await fetch(url);
+  let response;
+
+  try {
+    response = await fetch(url);
+  } catch (networkError) {
+    throw new Error(
+      `Network error while contacting Genderize API: ${networkError.message}`,
+    );
+  }
 
   if (!response.ok) {
-    throw new Error("Failed to fetch data from Genderize API");
+    const errorBody = await response.text();
+    throw new Error(
+      `Genderize API returned ${response.status} ${response.statusText}: ${errorBody}`,
+    );
   }
 
   const data = await response.json();
-
   return data;
 }
 

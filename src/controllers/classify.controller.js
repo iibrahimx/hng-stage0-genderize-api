@@ -46,6 +46,8 @@ async function classifyName(req, res) {
 
     return sendSuccess(res, 200, processedData);
   } catch (error) {
+    console.error("Genderize fetch error:", error.message);
+
     return sendError(
       res,
       502,
